@@ -16,9 +16,9 @@ Use it for startup discovery, competitor watch, lead generation, investment sour
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Uneed Alternatives API](#uneed-alternatives-api) | `/v2/uneed/alternatives` | 1 | List the alternatives written up on an Uneed alternatives page. |
-| [Uneed Product API](#uneed-product-api) | `/v2/uneed/product` | 1 | Retrieve one Uneed product, including its description, maker, images, and similar products. |
-| [Uneed Search API](#uneed-search-api) | `/v2/uneed/search` | 1 | List Uneed products from the daily homepage or from a keyword. |
+| [Uneed Alternatives API](#uneed-alternatives-api) | `/v2/uneed/alternatives` | 100 | List the alternatives written up on an Uneed alternatives page. |
+| [Uneed Product API](#uneed-product-api) | `/v2/uneed/product` | 100 | Retrieve one Uneed product, including its description, maker, images, and similar products. |
+| [Uneed Search API](#uneed-search-api) | `/v2/uneed/search` | 100 | List Uneed products from the daily homepage or from a keyword. |
 
 ## Table of contents
 
@@ -52,7 +52,7 @@ pip install requests        # Python
 
 List the alternatives written up on an Uneed alternatives page.
 
-`GET | POST https://api.piloterr.com/v2/uneed/alternatives` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/uneed/alternatives` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -188,7 +188,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Retrieve one Uneed product, including its description, maker, images, and similar products.
 
-`GET | POST https://api.piloterr.com/v2/uneed/product` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/uneed/product` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -373,7 +373,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 List Uneed products from the daily homepage or from a keyword.
 
-`GET | POST https://api.piloterr.com/v2/uneed/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/uneed/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -568,7 +568,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/uneed/alternatives` **1**, `/v2/uneed/product` **1**, `/v2/uneed/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/uneed/alternatives` **100**, `/v2/uneed/product` **100**, `/v2/uneed/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Uneed API return?
 
